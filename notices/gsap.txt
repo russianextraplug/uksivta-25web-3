@@ -1,0 +1,4 @@
+GSAP 3.15.1 and ScrollTrigger 3.15.1
+Copyright 2008-2026 GreenSock. All rights reserved.
+Use is subject to the GreenSock standard license.
+https://gsap.com/standard-license/
